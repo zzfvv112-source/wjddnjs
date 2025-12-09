@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모바일 테트리스</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="tetris-canvas" width="300" height="600"></canvas>
+        
+        <div id="sidebar">
+            <h3>다음 블록</h3>
+            <canvas id="next-block-canvas" width="120" height="120"></canvas>
+            <p>점수: <span id="score">0</span></p>
+            <p id="game-status">게임 시작</p>
+        </div>
+    </div>
+
+    <div id="controls">
+        <button id="rotate">🔄 회전</button>
+        <div class="horizontal-controls">
+            <button id="move-left">◀️ 왼쪽</button>
+            <button id="move-right">▶️ 오른쪽</button>
+        </div>
+        <button id="soft-drop">⬇️ 천천히 내리기</button>
+        <button id="hard-drop">⏬ 하드 드롭</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
